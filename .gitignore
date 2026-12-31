@@ -1,0 +1,9 @@
+data/
+private_source_manifest.json
+*.edf
+*.event
+*.tmp
+__pycache__/
+.pytest_cache/
+.venv/
+repro-check/
