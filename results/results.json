@@ -1,0 +1,136 @@
+{
+  "attribution": {
+    "source": "Schalk, G. (2009). EEG Motor Movement/Imagery Dataset v1.0.0, PhysioNet.",
+    "doi": "https://doi.org/10.13026/C28G6P",
+    "license": "Open Data Commons Attribution License 1.0",
+    "license_url": "https://physionet.org/content/eegmmidb/view-license/1.0.0/",
+    "source_page": "https://physionet.org/content/eegmmidb/1.0.0/"
+  },
+  "design": {
+    "predeclared_pairs": 10,
+    "records": 20,
+    "official_checksum_list_sha256": "7f5d16957d8ee7bce86cc7ccba0e5994f63f33781607eb3f838392d49311a208",
+    "official_EDF_checksum_matches": 20,
+    "condition_order": [
+      "eyes open",
+      "eyes closed"
+    ],
+    "channels": [
+      "O1",
+      "OZ",
+      "O2"
+    ],
+    "fs_hz": 160,
+    "observed_record_duration_range_s": [
+      61.0,
+      61.0
+    ],
+    "interval_s": [
+      5,
+      55
+    ],
+    "window_s": 4,
+    "overlap_s": 2,
+    "window": "periodic Hann",
+    "detrend": "constant",
+    "fft_resolution_hz": 0.25,
+    "alpha_band_hz": [
+      8,
+      13
+    ],
+    "relative_denominator_hz": [
+      1,
+      40
+    ],
+    "artifact_screen": {
+      "ptp_uv_inclusive": [
+        1,
+        200
+      ],
+      "min_windows_each_channel_each_run": 15,
+      "kept_channel_windows": 656,
+      "total_channel_windows": 1440,
+      "counts_by_condition": {
+        "eyes_open": {
+          "kept": 370,
+          "total": 720
+        },
+        "eyes_closed": {
+          "kept": 286,
+          "total": 720
+        }
+      }
+    },
+    "bootstrap_seed": 2027,
+    "bootstrap_draws": 10000,
+    "software": {
+      "python": "3.12.16",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0"
+    }
+  },
+  "primary": {
+    "included_pairs": 4,
+    "median_eo_alpha_uv2": 22.51915806381538,
+    "median_ec_alpha_uv2": 133.81585688922803,
+    "mean_paired_db_ec_over_eo": 6.037761856092709,
+    "median_paired_db_ec_over_eo": 4.7516310088122236,
+    "paired_db_bootstrap95_percentile": [
+      1.2929548300232319,
+      10.88562648181905
+    ],
+    "geometric_mean_power_ratio_ec_over_eo": 4.0158380062579955,
+    "pairs_ec_greater_than_eo": 4,
+    "median_eo_relative_alpha": 0.1265841938286833,
+    "median_ec_relative_alpha": 0.3316928408396669,
+    "mean_paired_relative_alpha_change_percentage_points": 25.22676379155947
+  },
+  "sensitivity_unscreened": {
+    "included_pairs": 10,
+    "median_eo_alpha_uv2": 108.48667528682375,
+    "median_ec_alpha_uv2": 800.3383412390301,
+    "mean_paired_db_ec_over_eo": 7.734569471642182,
+    "median_paired_db_ec_over_eo": 8.5202913408196,
+    "paired_db_bootstrap95_percentile": [
+      5.135498901070104,
+      10.179571405514393
+    ],
+    "geometric_mean_power_ratio_ec_over_eo": 5.935495050397876,
+    "pairs_ec_greater_than_eo": 10,
+    "median_eo_relative_alpha": 0.1425168863647496,
+    "median_ec_relative_alpha": 0.6160489966474549,
+    "mean_paired_relative_alpha_change_percentage_points": 33.64145496240326
+  },
+  "posthoc_unscreened_same_primary_subset": {
+    "included_pairs": 4,
+    "median_eo_alpha_uv2": 22.61559365718349,
+    "median_ec_alpha_uv2": 125.59930382036876,
+    "mean_paired_db_ec_over_eo": 5.946929262406423,
+    "median_paired_db_ec_over_eo": 4.5756279574561525,
+    "paired_db_bootstrap95_percentile": [
+      1.2866251487569138,
+      10.873968437161142
+    ],
+    "geometric_mean_power_ratio_ec_over_eo": 3.932719089297307,
+    "pairs_ec_greater_than_eo": 4,
+    "median_eo_relative_alpha": 0.12499271379706861,
+    "median_ec_relative_alpha": 0.31824708236322974,
+    "mean_paired_relative_alpha_change_percentage_points": 24.621745262266003
+  },
+  "posthoc_unscreened_excluded_subset": {
+    "included_pairs": 6,
+    "median_eo_alpha_uv2": 188.26754848383513,
+    "median_ec_alpha_uv2": 1922.226280751039,
+    "mean_paired_db_ec_over_eo": 8.926329611132688,
+    "median_paired_db_ec_over_eo": 10.199031683420028,
+    "paired_db_bootstrap95_percentile": [
+      6.842719587630529,
+      10.892356417194486
+    ],
+    "geometric_mean_power_ratio_ec_over_eo": 7.8096750008205715,
+    "pairs_ec_greater_than_eo": 6,
+    "median_eo_relative_alpha": 0.17350881661628623,
+    "median_ec_relative_alpha": 0.699252324612964,
+    "mean_paired_relative_alpha_change_percentage_points": 39.65459476249476
+  }
+}
